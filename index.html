@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Malakai-vi | Unity & Gameplay Programmer Portfolio</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-hover: #0284c7;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2rem 1rem;
+    }
+    .container { max-width: 900px; margin: 0 auto; }
+    header {
+      text-align: center;
+      padding: 3rem 1rem;
+      border-bottom: 1px solid #334155;
+      margin-bottom: 3rem;
+    }
+    h1 { font-size: 2.5rem; margin-bottom: 0.5rem; }
+    .subtitle { color: var(--accent); font-size: 1.2rem; font-weight: 500; margin-bottom: 1rem; }
+    .bio { color: var(--muted); max-width: 650px; margin: 0 auto 1.5rem; }
+    .links { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+    .btn {
+      display: inline-block;
+      padding: 0.65rem 1.25rem;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: background 0.2s;
+    }
+    .btn-primary { background: var(--accent); color: #0f172a; }
+    .btn-primary:hover { background: var(--accent-hover); color: #fff; }
+    .btn-outline { border: 1px solid #475569; color: var(--text); }
+    .btn-outline:hover { border-color: var(--accent); color: var(--accent); }
+    h2 { font-size: 1.6rem; margin-bottom: 1.5rem; border-left: 4px solid var(--accent); padding-left: 0.75rem; }
+    .project-card {
+      background: var(--card);
+      border-radius: 10px;
+      padding: 2rem;
+      margin-bottom: 2rem;
+      border: 1px solid #334155;
+    }
+    .project-header { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem; }
+    .project-title { font-size: 1.4rem; color: #fff; }
+    .tags { display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 1rem; }
+    .tag { background: #0f172a; color: var(--accent); font-size: 0.8rem; padding: 0.25rem 0.65rem; border-radius: 999px; border: 1px solid #334155; }
+    .project-desc { color: var(--muted); margin-bottom: 1.5rem; }
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+      margin-bottom: 3rem;
+    }
+    .skill-box { background: var(--card); padding: 1.25rem; border-radius: 8px; border: 1px solid #334155; }
+    .skill-box h3 { font-size: 1rem; color: var(--accent); margin-bottom: 0.4rem; }
+    .skill-box p { color: var(--muted); font-size: 0.9rem; }
+    footer { text-align: center; color: var(--muted); font-size: 0.85rem; padding-top: 2rem; border-top: 1px solid #334155; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Malakai-vi</h1>
+      <p class="subtitle">Unity & Gameplay Programmer (C# / Game AI / Systems)</p>
+      <p class="bio">
+        Game development student focused on gameplay systems, classical AI algorithms, and clean C# architecture in Unity. Currently seeking an Erasmus+ internship in Belgium.
+      </p>
+      <div class="links">
+        <a href="https://github.com/Malakai-vi" target="_blank" class="btn btn-outline">GitHub</a>
+        <a href="https://malakai-vi.itch.io/" target="_blank" class="btn btn-outline">Itch.io</a>
+        <a href="https://www.linkedin.com/in/TU-PERFIL-LINKEDIN" target="_blank" class="btn btn-primary">LinkedIn</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>Featured Project</h2>
+      <div class="project-card">
+        <div class="project-header">
+          <h3 class="project-title">Minesweeper AI — Deterministic & Probabilistic Solver</h3>
+          <span style="color: var(--muted); font-size: 0.9rem;">Unity 6 · C# · WebGL</span>
+        </div>
+        <div class="tags">
+          <span class="tag">Unity 6</span>
+          <span class="tag">C#</span>
+          <span class="tag">Backtracking AI</span>
+          <span class="tag">Probability Solver</span>
+          <span class="tag">WebGL</span>
+        </div>
+        <p class="project-desc">
+          A 3D/2.5D Minesweeper implementation built in Unity featuring an autonomous AI solver. Combines deterministic rule-based deduction with constraint-satisfaction backtracking and probability calculation for uncertain board states, playable directly in the browser.
+        </p>
+        <div class="links" style="justify-content: flex-start;">
+          <a href="https://malakai-vi.itch.io/minesweeper-ai-unity-tech-demo" target="_blank" class="btn btn-primary">▶ Play Live Demo (Itch.io)</a>
+          <a href="https://github.com/Malakai-vi/Minesweeper" target="_blank" class="btn btn-outline">View Source Code (GitHub)</a>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Technical Stack</h2>
+      <div class="skills-grid">
+        <div class="skill-box">
+          <h3>Game Engine & Languages</h3>
+          <p>Unity 6 (URP / WebGL), C#, .NET, Object-Oriented & Event-Driven Architecture</p>
+        </div>
+        <div class="skill-box">
+          <h3>Gameplay & AI</h3>
+          <p>State Machines, Pathfinding, Constraint Solving, Backtracking, Grid Systems</p>
+        </div>
+        <div class="skill-box">
+          <h3>Tools & Workflow</h3>
+          <p>Git / GitHub, Visual Studio / VS Code, Agile Prototyping, Profiling</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>Available for Erasmus+ Game Programming Internships · Built with GitHub Pages</p>
+    </footer>
+  </div>
+</body>
+</html>
